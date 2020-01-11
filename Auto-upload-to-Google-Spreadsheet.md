@@ -17,6 +17,7 @@ docs.google.com/spreadsheets/d/**16pcIzB7AsjM4KjJgHTMm3fJdo-4n2eK4PGN8qEJVZh0**/
 {  
   "UploadEnabled": true,
   "TestUpload": false,
+  "SheetName": "Sheet1",
   "SpreadsheetId": "16pcIzB7AsjM4KjJgHTMm3fJdo-4n2eK4PGN8qEJVZh0",
   "CredentialLocation": "C:\\Users\\<User>\\AppData\\Roaming\\HearthstoneDeckTracker\\Plugins\\BattlegroundsMatchData\\MyCredential.json"
 }

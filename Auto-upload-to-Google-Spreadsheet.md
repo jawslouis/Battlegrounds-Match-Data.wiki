@@ -14,4 +14,6 @@ docs.google.com/spreadsheets/d/**16pcIzB7AsjM4KjJgHTMm3fJdo-4n2eK4PGN8qEJVZh0**/
 ### Plugin Setup
 6. From the deck tracker toolbar, go to `Plugins -> Battlegrounds Match Data Settings`. This will open the below settings menu. Enable Google Spreadsheet Upload, and fill in the Spreadsheet ID and file location for the JSON credential.
 
+![Manage Account](../blob/master/Images/settings.PNG?raw=true)  
+
 7. That's it. You're finally done! Restart Hearthstone Deck Tracker and make sure the plugin is enabled. Your games will now be both saved in a local CSV, and uploaded to your Google spreadsheet.

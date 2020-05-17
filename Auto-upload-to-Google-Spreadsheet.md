@@ -12,22 +12,6 @@ Auto-uploading is an optional feature that is disabled by default. Setting this 
 docs.google.com/spreadsheets/d/**16pcIzB7AsjM4KjJgHTMm3fJdo-4n2eK4PGN8qEJVZh0**/edit#gid=0
 
 ### Plugin Setup
-6. Go to the plugin folder. It can be found at `Options -> Tracker -> Plugins -> Plugins Folder`. Open `BattlegroundsMatchData.config` using a text editor.
-7. Set `UploadEnabled` to true, and fill in your Spreadsheet ID and the file location for the JSON credential. Your config file should look like below. Make sure the file path uses double slashes:
-```
-{  
-  "UploadEnabled": true,
-  "TestUpload": false,
-  "SheetForMyEndingBoard": "MyResults",
-  "SheetForAllBoards": "AllBoards",
-  "TurnToStartTrackingAllBoards": 1,
-  "SpreadsheetId": "16pcIzB7AsjM4KjJgHTMm3fJdo-4n2eK4PGN8qEJVZh0",
-  "CredentialLocation": "C:\\Users\\<User>\\AppData\\Roaming\\HearthstoneDeckTracker\\Plugins\\BattlegroundsMatchData\\MyCredential.json"
-}
-```
-8. That's it. You're finally done! Restart Hearthstone Deck Tracker and make sure the plugin is enabled. Your games will now be both saved in a local CSV, and uploaded to your Google spreadsheet.
+6. From the deck tracker toolbar, go to `Plugins -> Battlegrounds Match Data Settings`. This will open the below settings menu. Enable Google Spreadsheet Upload, and fill in the Spreadsheet ID and file location for the JSON credential.
 
-You can disable uploading at any point by going to `Plugins -> Battlegrounds Stats -> Enable Google Spreadsheet Upload`
-
-![Manage Upload](../blob/master/Images/set-upload.png?raw=true)  
-
+7. That's it. You're finally done! Restart Hearthstone Deck Tracker and make sure the plugin is enabled. Your games will now be both saved in a local CSV, and uploaded to your Google spreadsheet.

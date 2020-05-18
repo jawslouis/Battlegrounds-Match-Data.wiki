@@ -9,7 +9,7 @@ Your config file should look like below. Make sure all file paths use double sla
   "SpreadsheetUploadEnabled": true,
   "SheetForMyEndingBoard": "MyResults",
   "SheetForAllBoards": "AllBoards",
-  "SpreadsheetId": "1icAm5essM52QRjjYVe4SJLOOA9y0wY9M-vet5mIfArY",
+  "SpreadsheetId": "1icAW5essMZ2Q5jj8Ve4VmLOOAcy0QY9M-vdt5mHf7rY",
   "CredentialLocation": "C:\\Users\\<user>\\AppData\\Roaming\\HearthstoneDeckTracker\\Plugins\\BattlegroundsMatchData\\MyCredential.json",
   "GraphqlUploadEnabled": true,
   "GraphqlUploadLocal": false
